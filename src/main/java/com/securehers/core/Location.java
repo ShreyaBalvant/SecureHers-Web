@@ -1,0 +1,3 @@
+package com.securehers.core;
+import java.util.Objects;
+public final class Location { private final long id; private final String name; private final double latitude, longitude; public Location(long id,String name,double latitude,double longitude){this.id=id;this.name=name;this.latitude=latitude;this.longitude=longitude;} public long id(){return id;} public String name(){return name;} public double latitude(){return latitude;} public double longitude(){return longitude;} @Override public boolean equals(Object o){return o instanceof Location l&&id==l.id;} @Override public int hashCode(){return Objects.hash(id);} }

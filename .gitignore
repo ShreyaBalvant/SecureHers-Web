@@ -1,0 +1,6 @@
+@"
+*.class
+work/
+target/
+frontend/node_modules/
+.env

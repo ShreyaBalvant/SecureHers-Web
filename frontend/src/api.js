@@ -1,0 +1,1 @@
+const base=import.meta.env.VITE_API_URL||"http://localhost:8080"; export async function safest(origin,destination){const r=await fetch(`${base}/api/route/safest`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({origin,destination})});if(!r.ok)throw new Error("Route unavailable");return r.json();}

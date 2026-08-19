@@ -1,0 +1,1 @@
+package com.securehers.api; import java.util.List; public record RouteDto(List<LocationDto> path){} record LocationDto(long id,String name,double latitude,double longitude){} record CoordinateDto(double latitude,double longitude){} record SafeSpotRequest(CoordinateDto origin,double minimumSafety){}
